@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HomeWork 15</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="styles/main.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 text-gray-800 font-sans">
+  <header class="bg-blue-700 text-white p-6 shadow">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-3xl font-bold">HomeWork 15</h1>
+      <nav>
+        <a href="#about" class="mx-2 hover:underline">Головна</a>
+        <a href="#services" class="mx-2 hover:underline">Послуги</a>
+        <a href="#contact" class="mx-2 hover:underline">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="bg-white py-16" id="about">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-2xl font-semibold mb-4">Ласкаво просимо!</h2>
+      <p class="mb-6 text-lg">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Obcaecati quae libero ab quos
+        facilis veritatis adipisci sint, officia aliquid harum.
+      </p>
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
+        alt="Головне зображення" class="mx-auto rounded-lg shadow-lg w-full max-w-xl">
+    </div>
+  </section>
+  <section class="bg-gray-50 py-16" id="services">
+    <div class="container mx-auto px-4">
+      <h2 class="text-2xl font-semibold text-center mb-8">Наші послуги</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+          <h3 class="text-xl font-bold mb-2">Lorem.</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, animi?</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+          <h3 class="text-xl font-bold mb-2">Lorem.</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde, veniam!</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+          <h3 class="text-xl font-bold mb-2">Lorem.</h3>
+          <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Harum, id.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="bg-white py-16" id="contact">
+    <div class="container mx-auto px-4 max-w-lg">
+      <h2 class="text-2xl font-semibold text-center mb-6">Зв'яжіться з нами</h2>
+      <form class="bg-gray-100 p-6 rounded-lg shadow space-y-4">
+        <div>
+          <label class="block mb-1 font-medium" for="name">Ім'я</label>
+          <input class="w-full p-2 border border-gray-300 rounded" type="text" id="name" name="name" required>
+        </div>
+        <div>
+          <label class="block mb-1 font-medium" for="email">Email</label>
+          <input class="w-full p-2 border border-gray-300 rounded" type="email" id="email" name="email" required>
+        </div>
+        <div>
+          <label class="block mb-1 font-medium" for="message">Повідомлення</label>
+          <textarea class="w-full p-2 border border-gray-300 rounded" id="message" name="message" rows="4"
+            required></textarea>
+        </div>
+        <button type="submit"
+          class="w-full bg-blue-700 text-white py-2 rounded hover:bg-blue-800 transition">Відправити</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="bg-blue-700 text-white text-center p-4 mt-8">
+    <p>&copy; Lorem ipsum dolor sit. Всі права захищені.</p>
+  </footer>
+</body>
+
+</html>
